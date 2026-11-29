@@ -51,7 +51,7 @@ export default function PhilosophyPage() {
   We take places and enterprises organized around isolated transactions and reorganize them around interconnected, interoperating human life.
   Whether we are turning around a stagnant business, activating an underutilized retail property, or developing a mixed-use Urbanburb from the ground up,
   we ask one governing question: What is the highest and best life this ecosystem can support?
-</p>
+
           </p>
         </div>
       </section>
