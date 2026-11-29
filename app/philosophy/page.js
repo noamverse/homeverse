@@ -21,12 +21,11 @@ export default function PhilosophyPage() {
         <div className="phil-hero__wrap">
           <div className="phil-hero__glow" aria-hidden="true" />
           <div className="phil-hero__container">
-            <p className="phil-hero__eyebrow">A philosophy, not a pitch.</p>
+            <p className="phil-hero__eyebrow">A worldview, not a pitch.</p>
             <h1 className="phil-hero__title">Life is a family, not a marketplace.</h1>
             <p className="phil-hero__sub">
-              We are creating a new economy, a Relational Economy. Across business, capital,
-              hospitality, investment, and community — we build environments where people experience
-              belonging, connection, and unconditional human value.
+              HOME designs, builds, and operates vertically integrated relational
+              ecosystems where economic value and human fullness reinforce one another.
             </p>
           </div>
         </div>
@@ -40,9 +39,19 @@ export default function PhilosophyPage() {
             Human beings should relate to one another as family, rather than transactions.
           </blockquote>
           <p className="phil-core__body">
-            The modern world is foundationalized on transactions rather than trust — networking, selling, status,
-            performance, optimization, persuasion, metrics. The paradigm we are building is of a different premise:
-            the next generation of institutions will be the ones making people feel more human, more connected, and more at home.
+  Modern life has been systematically fragmented. Where we live, work, eat, build, invest, gather, and belong
+  have been separated into disconnected, transactional boxes. Cities and enterprises have been engineered around isolated extraction
+  —treating people as passing consumers rather than interconnected human life. HOME exists to bring the world back together.
+</p>
+
+<p
+  className="phil-core__body"
+  style={{ marginTop: "1.5rem" }}
+>
+  We take places and enterprises organized around isolated transactions and reorganize them around interconnected, interoperating human life.
+  Whether we are turning around a stagnant business, activating an underutilized retail property, or developing a mixed-use Urbanburb from the ground up,
+  we ask one governing question: What is the highest and best life this ecosystem can support?
+</p>
           </p>
         </div>
       </section>
@@ -100,7 +109,7 @@ export default function PhilosophyPage() {
             If this sounds like the world you want to live in — you are already part of it.
           </h2>
           <p className="phil-invitation__sub">
-            HOME is not a company you join. It is a way of being the world is organizing around.
+            HOME is a new economic system that the world is organizing around.
             You are welcome here.
           </p>
         </div>
