@@ -428,7 +428,7 @@ export default function HomePage() {
         <section className="hp-section hp-stories" aria-labelledby="stories-heading">
           <div className="hp-section__header">
             <h2 className="hp-section__title" id="stories-heading">
-              Stories that relate and resonate.
+              Stories from a world being built differently.
             </h2>
             <Link href="/stories" className="hp-section__link">
               View all stories &rarr;
