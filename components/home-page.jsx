@@ -361,9 +361,7 @@ export default function HomePage() {
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: reduce ? 0.3 : 1.0, ease: "easeOut", delay: reduce ? 0.4 : 6.3 }}
             >
-              HOME is a global institution building vertically integrated relational ecosystems that bring people, 
-              enterprises, capital, places, culture, and infrastructure into one interconnected system designed to 
-              cultivate and circulate fullness across human life.
+              A global institution building vertically integrated relational ecosystems bringing people, enterprises, capital, and places together to cultivate and circulate fullness throughout human life.
             </motion.p>
           </div>
         </div>
