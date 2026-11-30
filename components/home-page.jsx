@@ -411,7 +411,7 @@ export default function HomePage() {
         <section className="hp-section hp-profiles" aria-labelledby="profiles-heading">
           <div className="hp-section__header">
             <h2 className="hp-section__title" id="profiles-heading">
-              People creating the future of the Relational Economy.
+              The people bringing the Relational Economy to life.
             </h2>
             <Link href="/family" className="hp-section__link">
               View All &rarr;
