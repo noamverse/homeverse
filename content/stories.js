@@ -632,46 +632,7 @@ export const stories = [
     "The opportunity is to build the institutional territory in which those capabilities can finally compound together."
   ]
 },
-
-
-  {
-    slug: "placeholder-story-essay-one",
-    kind: "essay",
-    title: "[Essay Title]",
-    publishedDate: "2026-04-09",
-    readTime: "9 min read",
-    category: "ESSAY",
-    byline: "By Noam Rahmian",
-    excerpt:
-      "An essay on relationship, belonging, and the refusal of audience logic.",
-    heroImage: "/images/stories/placeholder.jpg",
-    body: [
-      "This is a placeholder for the opening of an essay. The essay form at HOME is slower and more exploratory than a dispatch — it earns its length.",
-      "A second paragraph where the argument begins to form. Not a claim, but a pressure — a thing the writer is trying to hold in language.",
-      "A third paragraph that admits a complication. Good essays don't resolve too easily.",
-      "A fourth paragraph that opens up rather than closes down. The reader is trusted.",
-      "A closing paragraph that leaves the essay open — a door rather than a wall.",
-    ],
-  },
-  {
-    slug: "placeholder-story-reflection-two",
-    kind: "reflection",
-    title: "[Long-form Portrait Title]",
-    publishedDate: "2026-04-08",
-    readTime: "10 min read",
-    category: "REFLECTION",
-    byline: "By Noam Rahmian",
-    excerpt:
-      "A long-horizon piece about patronage, time, and protecting institutions that deserve to deepen.",
-    heroImage: "/images/stories/placeholder.jpg",
-    body: [
-      "This is a placeholder for the opening of a long-form reflection. Long-horizon pieces at HOME take their time. They trust the reader to stay.",
-      "A second paragraph that establishes the stakes — not dramatically, but clearly. Something is being protected here. Something matters.",
-      "A third paragraph that introduces an unexpected angle. The piece has found its real subject.",
-      "A fourth paragraph where the argument reaches its deepest point. The reader is somewhere they didn't expect to be.",
-      "A closing paragraph that settles rather than summarizes. The reader leaves with more than they arrived with.",
-    ],
-  },
+  
 
 ];
 
