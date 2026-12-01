@@ -12,12 +12,12 @@ const exploreLinks = [
 ];
 
 const ecosystemLinks = [
-  { href: "/ecosystem#ventures",   label: "HOME Ventures" },
-  { href: "/ecosystem#engine",         label: "HOME Engine" },
-  { href: "/ecosystem#fellowship", label: "HOME Fellowship" },
+  { href: "/ecosystem#osher",   label: "OSHER" },
+  { href: "/ecosystem#forma",         label: "FORMA" },
+  { href: "/ecosystem#development", label: "HOME Development" },
   { href: "/ecosystem#hospitality",       label: "HOME Hospitality" },
-  { href: "/ecosystem#ai",            label: "HOME AI" },
-  { href: "/ecosystem#base",   label: "HOME Base" },
+  { href: "/ecosystem#foreign affairs",            label: "HOME Foreign Affairs" },
+  { href: "/ecosystem#ventures",   label: "HOME Ventures" },
 ];
 
 export default function SiteFooter() {
