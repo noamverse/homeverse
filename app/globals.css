@@ -9618,3 +9618,112 @@ h1, h2, h3, h4, h5, h6 {
   text-align: center;
   padding: 80px 0;
 }
+
+
+/* ═══════════════════════════════════════════════════════════════════════════
+   STORIES — EDITORIAL BODY FORMATTING
+   Opt-in styles used by the story-body markers in content/stories.js.
+   Existing unmarked paragraphs retain their original typography.
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.story-body-paragraph strong {
+  font-weight: 700;
+  color: var(--ink);
+}
+
+.story-body-paragraph em {
+  font-style: italic;
+  color: rgba(240, 237, 232, 0.92);
+}
+
+.story-body-heading {
+  font-family: "Playfair Display", serif;
+  font-weight: 600;
+  color: var(--ink);
+  letter-spacing: -0.02em;
+}
+
+.story-body-heading--h2 {
+  font-size: clamp(1.7rem, 3.4vw, 2.35rem);
+  line-height: 1.18;
+  margin: 3.5rem 0 1.35rem;
+}
+
+.story-body-heading--h3 {
+  font-size: clamp(1.3rem, 2.5vw, 1.7rem);
+  line-height: 1.25;
+  color: var(--gold);
+  margin: 2.5rem 0 1rem;
+}
+
+.story-body-divider {
+  width: min(280px, 55%);
+  height: 1px;
+  border: 0;
+  margin: 3.25rem auto;
+  background: linear-gradient(
+    90deg,
+    transparent,
+    rgba(201, 168, 76, 0.58),
+    transparent
+  );
+}
+
+.story-body-quote {
+  margin: 3rem 0;
+  padding: 0 0 0 1.5rem;
+  border-left: 1px solid rgba(201, 168, 76, 0.68);
+  color: var(--ink);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.25rem, 2.4vw, 1.7rem);
+  font-style: italic;
+  line-height: 1.55;
+}
+
+.story-body-quote p {
+  margin: 0;
+}
+
+.story-body-large {
+  max-width: 28ch;
+  margin: 3.75rem auto;
+  color: var(--ink);
+  font-family: "Playfair Display", serif;
+  font-size: clamp(1.8rem, 3.6vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  text-wrap: balance;
+}
+
+.story-body-large p {
+  margin: 0;
+}
+
+.story-body-large p + p {
+  margin-top: 0.8rem;
+}
+
+@media (max-width: 640px) {
+  .story-body-heading--h2 {
+    margin-top: 2.75rem;
+    margin-bottom: 1.1rem;
+  }
+
+  .story-body-heading--h3 {
+    margin-top: 2rem;
+  }
+
+  .story-body-divider {
+    margin: 2.5rem auto;
+  }
+
+  .story-body-quote {
+    margin: 2.5rem 0;
+    padding-left: 1rem;
+  }
+
+  .story-body-large {
+    margin: 3rem auto;
+  }
+}
