@@ -46,8 +46,8 @@ function LeadStory({ story }) {
         <p className="stories-lead__category">{story.category}</p>
         <h2 className="stories-lead__title">{story.title}</h2>
         <p className="stories-lead__byline">
-          By Noam Rahmian &middot; {formatMonthYear(story.publishedDate)}
-        </p>
+  {story.byline || "By Noam Rahmian"} &middot; {formatMonthYear(story.publishedDate)}
+</p>
         {story.readTime && (
           <p className="stories-lead__readtime">{story.readTime}</p>
         )}
@@ -77,8 +77,8 @@ function SecondaryCard({ story, delay = 0 }) {
         <p className="stories-secondary-card__category">{story.category}</p>
         <h3 className="stories-secondary-card__title">{story.title}</h3>
         <p className="stories-secondary-card__byline">
-          By Noam Polinger &middot; {formatMonthYear(story.publishedDate)}
-        </p>
+  {story.byline || "By Noam Rahmian"} &middot; {formatMonthYear(story.publishedDate)}
+</p>
         <p className="stories-secondary-card__excerpt">{story.excerpt}</p>
         <span className="stories-secondary-card__read-link" aria-hidden="true">Read →</span>
       </div>
@@ -103,8 +103,8 @@ function GridCard({ story, delay = 0 }) {
         <p className="stories-grid-card__category">{story.category}</p>
         <h3 className="stories-grid-card__title">{story.title}</h3>
         <p className="stories-grid-card__meta">
-          By Noam Polinger &middot; {formatMonthDayYear(story.publishedDate)} &middot; {story.readTime}
-        </p>
+  {story.byline || "By Noam Rahmian"} &middot; {formatMonthDayYear(story.publishedDate)} &middot; {story.readTime}
+</p>
       </div>
     </Link>
   );
