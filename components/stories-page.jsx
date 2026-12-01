@@ -46,7 +46,7 @@ function LeadStory({ story }) {
         <p className="stories-lead__category">{story.category}</p>
         <h2 className="stories-lead__title">{story.title}</h2>
         <p className="stories-lead__byline">
-          By Noam Polinger &middot; {formatMonthYear(story.publishedDate)}
+          By Noam Rahmian &middot; {formatMonthYear(story.publishedDate)}
         </p>
         {story.readTime && (
           <p className="stories-lead__readtime">{story.readTime}</p>
