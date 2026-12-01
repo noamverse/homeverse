@@ -323,7 +323,7 @@ export default function EcosystemPage() {
 
           <div className="container">
             <p className="eco-loop-coda home-reveal">
-              And then — it begins again. Deeper every time.
+              And then the cycle begins again, each time with greater capability and more possibility.
             </p>
           </div>
 
