@@ -281,8 +281,7 @@ export default function EcosystemPage() {
               <p className="eco-eyebrow">The Mechanism</p>
               <h2 className="eco-section-title">How It Compounds</h2>
               <p className="eco-section-sub">
-                Every arm of HOME feeds the others. Relationships deepen, stories multiply,
-                capital compounds, and belonging scales.
+                The HOME ecosystem is designed to create value through integration. Each cycle strengthens the capabilities and relationships of the entire institution.
               </p>
               <div className="eco-section-rule" aria-hidden="true" />
             </div>
