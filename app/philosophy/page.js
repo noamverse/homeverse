@@ -69,7 +69,7 @@ export default function PhilosophyPage() {
             <div className="phil-shift__col phil-shift__col--left">
               <p className="phil-shift__col-head">The Default System</p>
               <ul className="phil-shift__words">
-                {["Transaction", "Extraction", "Optimization", "Performance"].map((w) => (
+                {["Fragmentation", "Transaction", "Optimization", "Extraction"].map((w) => (
                   <li key={w} className="phil-shift__word">{w}</li>
                 ))}
               </ul>
@@ -78,7 +78,7 @@ export default function PhilosophyPage() {
             <div className="phil-shift__col phil-shift__col--right">
               <p className="phil-shift__col-head phil-shift__col-head--gold">What We Build Instead</p>
               <ul className="phil-shift__words">
-                {["Relationship", "Presence", "Trust", "Compounding"].map((w) => (
+                {["Relationship", "Reciprocity", "Integration", "Circulation"].map((w) => (
                   <li key={w} className="phil-shift__word">{w}</li>
                 ))}
               </ul>
@@ -92,8 +92,8 @@ export default function PhilosophyPage() {
         <div className="container">
           <p className="phil-label">Where It Shows Up</p>
           <p className="phil-expressions__intro">
-            This principle is not tied to an industry. It is tied to a way of being. It expresses
-            itself everywhere:
+            This is not a philosophy confined to a particular industry. It is an organizing principle for human life. 
+            It changes how we build, how we do business, how we invest, how we welcome people, and how we relate to one another.
           </p>
           <div className="phil-expressions__grid">
             {expressions.map((e) => (
@@ -114,8 +114,8 @@ export default function PhilosophyPage() {
             If this sounds like the world you want to live in — you are already part of it.
           </h2>
           <p className="phil-invitation__sub">
-            HOME is a new economic system that the world is organizing around.
-            You are welcome here.
+            HOME is building the institutional infrastructure for a more relational way of organizing life. The work takes shape through genuine relationships, enterprises, places, and communities. And it grows through what we create together.
+            There is another way to build. Welcome HOME.
           </p>
         </div>
       </section>
