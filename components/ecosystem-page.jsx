@@ -217,8 +217,8 @@ export default function EcosystemPage() {
               <p className="eco-hero__eyebrow">The Map</p>
               <h1 className="eco-hero__title">The HOME Ecosystem</h1>
               <p className="eco-hero__sub">
-                HOME is not a company. It is an ecosystem — a living constellation of vehicles
-                through which one mission expresses itself: life is a family, not a marketplace.
+                HOME is a vertically integrated relational ecosystem building the infrastructure through which people, enterprises, capital, places, 
+                and nations can come together to create a more relational world.
               </p>
             </div>
           </div>
