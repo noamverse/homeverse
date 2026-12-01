@@ -232,16 +232,16 @@ export default function EcosystemPage() {
           </div>
         </section>
 
-        {/* ══ SECTION 3 — MAJOR BRANCHES ═══════════════════════════════ */}
+        {/* ══ SECTION 3 — Our Institutions ═══════════════════════════════ */}
         <section className="eco-branches">
           <div className="container">
 
             <div className="eco-section-band home-reveal">
               <div className="eco-section-rule" aria-hidden="true" />
-              <p className="eco-eyebrow">The Constellation</p>
-              <h2 className="eco-section-title">Major Branches</h2>
+              <p className="eco-eyebrow">The Multiverse</p>
+              <h2 className="eco-section-title">Our Institutions</h2>
               <p className="eco-section-sub">
-                Each branch is a distinct expression of one principle. Every arm feeds the others.
+                Each institution within HOME has a distinct mandate. Together, they integrate the development of enterprises, places, international relationships, hospitality, and capital.
               </p>
               <div className="eco-section-rule" aria-hidden="true" />
             </div>
