@@ -31,7 +31,7 @@ const BRANCHES = [
     name: "HOME Development",
     status: "ACTIVE",
     tone: "active",
-    thesis: "Relational Development, First Places, and Urbanburbs.",
+    thesis: "Relational Development, First Places, & Urbanburbs.",
     description:
       "HOME Development originates, develops, transforms, and stewards physical environments organized around the interconnected experience of human life. We seek to create places that give human activity somewhere to flourish.",
     anchor: "#development",
@@ -61,7 +61,7 @@ const BRANCHES = [
     name: "HOME Ventures",
     status: "FORMING",
     tone: "forming",
-    thesis: "Orchestrating Capital and Venture Building.",
+    thesis: "Orchestrating Capital & Venture Building.",
     description:
       "HOME Ventures identifies investment opportunities, structures aligned partnerships, assembles capital, and participates in the ownership and long-term development of value across the ecosystem.",
     anchor: "#ventures",
