@@ -108,35 +108,35 @@ const COMPOUND_NODES = [
 
 const BUILDING_NOW = [
   {
-    name: "HOME Media Platform",
-    desc: "The publishing and distribution layer you are standing in.",
+    name: "HOME",
+    desc: "The development of the overarching institutional architecture, governing philosophy, shared infrastructure, and relationships connecting the entire ecosystem.",
   },
   {
-    name: "HOME Fellowship",
-    desc: "Dinners, gatherings, and events forming the core community.",
+    name: "OSHER",
+    desc: "Developing the ecosystem and enterprise development model and identifying opportunities.",
   },
   {
-    name: "HOME Ventures",
-    desc: "First syndicate investments in aligned founders.",
+    name: "FORMA",
+    desc: "Developing the physical infrastructure and construction capabilities required to translate concepts, plans, and development opportunities into built reality.",
   },
   {
-    name: "HOME AI",
-    desc: "The tools that power every other arm and distribute the roots of our ecosystem.",
+    name: "HOME Development",
+    desc: "Originating and advancing the development of integrated relational ecosystems, including the transformation and repositioning of overlooked properties and the creation of new places.",
   },
 ];
 
 const EMERGING_NEXT = [
   {
-    name: "HOME Engine (first cohort)",
-    desc: "Full incubation program launching in our first city.",
+    name: "HOME Foreign Affairs",
+    desc: "Cultivating international relationships and establishing the institutional foundations for cooperation between people, enterprises, markets, and nations.",
   },
   {
-    name: "HOME Base (first location)",
-    desc: "Scouting locations for our first physical flagship.",
+    name: "HOME Hospitality",
+    desc: "Developing our hospitality concepts and operating models that bring the philosophy of HOME into everyday life.",
   },
   {
-    name: "The Feminine Fund",
-    desc: "A dedicated vehicle for feminine founders.",
+    name: "HOME Ventures",
+    desc: "Establishing the investment architecture and ownership structures through which the ecosystem can finance and participate in the long-term value it creates.",
   },
   {
     name: "HOME Hospitality (first concept)",
@@ -147,28 +147,28 @@ const EMERGING_NEXT = [
 const PATHWAYS = [
   {
     condition: "If you build",
-    body: "We feature founders and companies we believe in. Start a relationship.",
+    body: "We develop enterprises, cultivate talent, and connect people with the capabilities, resources, and environments required to bring meaningful ideas into the world.",
     linkLabel: "Write to us →",
     href: "mailto:hello@homeverse.family",
     external: false,
   },
   {
     condition: "If you invest",
-    body: "We work with aligned capital. Share what you believe in, and why.",
+    body: "We believe capital can participate in the creation of enduring enterprises, integrated places, and institutions that generate shared economic and human value.",
     linkLabel: "Tell us your thesis →",
     href: "mailto:hello@homeverse.family?subject=Investment Thesis",
     external: false,
   },
   {
     condition: "If you gather",
-    body: "Fellowship is how HOME lives in the world. You are always welcome at our table.",
+    body: "Through hospitality, shared experiences, and meaningful relationships, we create opportunities to come together beyond our titles, functions, and immediate interests.",
     linkLabel: "Join a gathering →",
     href: "mailto:hello@homeverse.family?subject=Fellowship Gathering",
     external: false,
   },
   {
     condition: "If you're becoming",
-    body: "HOME is a way of being before it is anywhere you go. Read, relate, and keep reading.",
+    body: "You do not need to arrive with a predetermined role. Explore the ideas, discover the people, and begin with a genuine relationship.",
     linkLabel: "Follow along →",
     href: "https://www.threads.com/@noamverse",
     external: true,
@@ -384,8 +384,8 @@ export default function EcosystemPage() {
               <p className="eco-eyebrow">You Are Invited</p>
               <h2 className="eco-section-title eco-section-title--narrow">Ways To Relate</h2>
               <p className="eco-relate-intro">
-                HOME does not onboard customers. It welcomes people. If any of this resonates,
-                here is how you can begin:
+                HOME is built through relationships. The ecosystem brings together people with different capabilities, ambitions, resources, and perspectives.
+                There is no single way to participate in the world we are building. What matters is the relationship, the shared purpose, and what becomes possible when we build together.
               </p>
               <div className="eco-section-rule" aria-hidden="true" />
             </div>
@@ -412,7 +412,7 @@ export default function EcosystemPage() {
         <section className="eco-closing home-reveal">
           <div className="eco-closing__glow" aria-hidden="true" />
           <p className="eco-closing__title">
-            This is not a company you join. It is a world organizing itself around a simple idea.
+            HOME is an institution built through people, enterprises, capital, places, and relationships, each contributing to a world in which human life can become more interconnected, more prosperous, and more full.
           </p>
           <p className="eco-closing__coda">
             Life is a family, not a marketplace.
