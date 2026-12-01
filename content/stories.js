@@ -395,8 +395,6 @@ export const stories = [
 
     "But there is also something incredibly exciting about entering a new arena. The more I explore this world, the more I recognize that I'm not necessarily departing from the work I've done throughout my life, I'm really just expanding the canvas.",
 
-    "I know that I want to build an enduring institution capable of envisioning, developing, revitalizing, and operating extraordinary places. I know that I want it to be an institution that brings together and orchestrates multiple disciplines of business.",
-
     "I want to build an enduring institution capable of envisioning, developing, revitalizing, and operating extraordinary places. One that can take something overlooked and unlock its potential, or take an empty canvas and create something that didn't previously exist.",
 
     "And ultimately, I want to build places that feel like home.",
