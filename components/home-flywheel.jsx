@@ -8,7 +8,7 @@ const PLANETS = [
   {
     id: "ventures",
     label: "HOME Ventures",
-    tooltip: "Capital for founders building belonging.",
+    tooltip: "Capitalization and stewardship for relational founders.",
     orbitR: 140,
     size: 42,
     color: "#c9a84c",
@@ -34,7 +34,7 @@ const PLANETS = [
   {
     id: "forma",
     label: "FORMA",
-    tooltip: "Construction and development infrastructure.",
+    tooltip: "Physical infrastructure and construction.",
     orbitR: 250,
     size: 50,
     color: "#7c5cbf",
