@@ -49,8 +49,8 @@ const BRANCHES = [
   {
     id: "foreign affairs",
     name: "HOME Foreign Affairs",
-    status: "ACTIVE",
-    tone: "active",
+    status: "FORMING",
+    tone: "forming",
     thesis: "Foreign Affairs Begin Where Foreignness Ends",
     description:
       "HOME Foreign Affairs builds the relational infrastructure through which nations, markets, and cultures can belong to one another. We develop corridors and ecosystems between cities and nations, creating the conditions for value and opportunity to move between worlds that might otherwise remain disconnected.",
