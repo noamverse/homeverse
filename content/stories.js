@@ -264,7 +264,7 @@ export const stories = [
   publishedDate: "2026-05-02",
   readTime: "5 min read",
   category: "ESSAY",
-  byline: "By Noam Polinger",
+  byline: "By Noam Rahmian",
   excerpt:
     "Why the future belongs to builders who can architect intelligence, not just prompt it.",
   heroImage: "/images/stories/ai-prompting-story.png",
@@ -324,7 +324,7 @@ export const stories = [
     publishedDate: "2026-04-09",
     readTime: "9 min read",
     category: "ESSAY",
-    byline: "By Noam Polinger",
+    byline: "By Noam Rahmian",
     excerpt:
       "An essay on relationship, belonging, and the refusal of audience logic.",
     heroImage: "/images/stories/placeholder.jpg",
@@ -343,7 +343,7 @@ export const stories = [
     publishedDate: "2026-04-08",
     readTime: "10 min read",
     category: "REFLECTION",
-    byline: "By Noam Polinger",
+    byline: "By Noam Rahmian",
     excerpt:
       "A long-horizon piece about patronage, time, and protecting institutions that deserve to deepen.",
     heroImage: "/images/stories/placeholder.jpg",
