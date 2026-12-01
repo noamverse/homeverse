@@ -7,64 +7,64 @@ import HomeFlywheel from "./home-flywheel";
 
 const BRANCHES = [
   {
-    id: "ventures",
-    name: "HOME Ventures",
+    id: "osher",
+    name: "OSHER",
     status: "ACTIVE",
     tone: "active",
-    thesis: "Capital for a more human world.",
+    thesis: "Relational Ecosystem Building & Integration.",
     description:
-      "A venture studio investing in, developing, and amplifying founders and companies who make life feel more human, relational, and alive. Includes The HOME Fund and The Feminine Fund.",
-    anchor: "#ventures",
+      "OSHER develops, turns around, and integrates relational enterprises and underutilized assets into thriving local ecosystems. We circulate economic value locally so human fullness and maximum profitability reinforce one another.",
+    anchor: "#osher",
   },
   {
-    id: "engine",
-    name: "HOME Engine",
-    status: "EMERGING",
-    tone: "emerging",
-    thesis: "Incubation for creative founders beyond tech.",
-    description:
-      "An institutional partner designed to equip founders and builders with the resources, systems, relationships, education, and strategic support they need to scale with clarity and power.",
-    anchor: "#engine",
-  },
-  {
-    id: "fellowship",
-    name: "HOME Fellowship",
+    id: "forma",
+    name: "FORMA",
     status: "ACTIVE",
     tone: "active",
-    thesis: "Come as you are, leave even more yourself.",
+    thesis: "From Land To Lasting Places.",
     description:
-      "Dinners, retreats, game nights, summits, and galas built on one principle: come as you are, leave even more yourself. No obligations. No agendas. Just family.",
-    anchor: "#fellowship",
+      "FORMA develops and delivers the physical infrastructure through which ideas, enterprises, and places become tangible.",
+    anchor: "#forma",
+  },
+  {
+    id: "development",
+    name: "HOME Development",
+    status: "ACTIVE",
+    tone: "active",
+    thesis: "Relational Development, First Places, and Urbanburbs.",
+    description:
+      "HOME Development originates, develops, transforms, and stewards physical environments organized around the interconnected experience of human life. We seek to create places that give human activity somewhere to flourish.",
+    anchor: "#development",
   },
   {
     id: "hospitality",
     name: "HOME Hospitality",
-    status: "FORMING",
-    tone: "forming",
-    thesis: "The flavor of HOME.",
+    status: "ACTIVE",
+    tone: "active",
+    thesis: "The Immersive Experience of HOME.",
     description:
-      "A portfolio of hospitality brands — fine dining, neighborhood concepts, and experiences — designed so every room feels like a place you belong.",
+      "HOME Hospitality translates the philosophy of HOME into the sensory experiences through which people encounter one another. We develop the concepts, operating systems, and experiences that make our philosophy tangible in everyday life.",
     anchor: "#hospitality",
   },
   {
-    id: "ai",
-    name: "HOME AI",
+    id: "foreign affairs",
+    name: "HOME Foreign Affairs",
     status: "ACTIVE",
     tone: "active",
-    thesis: "Intelligence, made human.",
+    thesis: "Foreign Affairs Begin Where Foreignness Ends",
     description:
-      "Our AI studio. We build the tools that make every other arm of the ecosystem more intelligent, more efficient, and more deeply relational.",
+      "HOME Foreign Affairs builds the relational infrastructure through which nations, markets, and cultures can belong to one another. We develop corridors and ecosystems between cities and nations, creating the conditions for value and opportunity to move between worlds that might otherwise remain disconnected.",
     anchor: "#ai",
   },
   {
-    id: "base",
-    name: "HOME Base",
+    id: "ventures",
+    name: "HOME Ventures",
     status: "FORMING",
     tone: "forming",
-    thesis: "Physical spaces where the ecosystem comes alive.",
+    thesis: "Orchestrating Capital and Venture Building.",
     description:
-      "Multi-purpose buildings in major cities — coworking, events, content studios, food halls, offices, and in-house services — designed as homes for founders, not as real estate.",
-    anchor: "#base",
+      "HOME Ventures identifies investment opportunities, structures aligned partnerships, assembles capital, and participates in the ownership and long-term development of value across the ecosystem.",
+    anchor: "#ventures",
   },
 ];
 
