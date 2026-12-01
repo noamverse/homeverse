@@ -411,65 +411,135 @@ export const stories = [
   ]
 },
 
-  {
-  slug: "the-shift-from-prompting-ai-to-operating-intelligence",
+  
+{
+  slug: "the-israel-latin-america-corridor",
   kind: "essay",
-  title: "The Shift From Prompting AI to Operating Intelligence",
-  publishedDate: "2026-05-02",
-  readTime: "5 min read",
+  title: "The Israel Latin America Corridor",
+  publishedDate: "2026-12-01",
+  readTime: "6 min read",
   category: "ESSAY",
   byline: "By Noam Rahmian",
   excerpt:
-    "Why the future belongs to builders who can architect intelligence, not just prompt it.",
-  heroImage: "/images/stories/ai-prompting-story.png",
+    "A Founding Thesis for Reciprocal Enterprise, Relational Diplomacy, and Durable Strategic Integration.",
+  heroImage: "/images/stories/the-israel-latin-america-corridor.jpg",
   body: [
-    "Everyone thinks the AI revolution is about asking better questions. It is not. That was the obvious layer. The first floor of a building most people will never finish climbing.",
+    "*Israel has innovation. Latin America has scale. What is missing is the institutional infrastructure capable of converting the strengths of both regions into shared enterprise, ownership, and strategic power.*",
 
-    "You open the model. You type. It answers. You feel the magic. Then you ask a follow-up and realize the model doesn't carry the room with it. You build something for users and they sit watching a spinner for twenty seconds before the answer lands all at once. You ask for clean structured output and you get an apology, a paragraph, and a code block. You test a prompt once, ship it, and real humans destroy it the next morning with the kind of messy, sideways, beautifully chaotic input that no script ever predicted.",
+    "Israel and Latin America should matter far more to one another than they presently do.",
 
-    "That moment is the door, and most people never walk through it. The ones who do stop seeing AI as a product and start seeing it for what it actually is.",
+    "Israel has built one of the world’s most concentrated environments for technological invention, scientific research, entrepreneurship, and problem-solving under pressure. Latin America possesses immense human, agricultural, industrial, cultural, and natural scale. Its cities are growing, its infrastructure needs are substantial, and its markets are large enough to transform companies.",
 
-    "AI is not the product. The world AROUND the AI is the product.",
+    "The complementarities are obvious. Israeli companies develop technologies in water, agriculture, healthcare, cybersecurity, energy, logistics, defense, finance, and public administration. Latin American countries offer major agricultural systems, natural resources, urban markets, industrial networks, and deployment environments.",
 
-    "This is the same lesson I keep relearning in everything I build. The model is never the thing. The environment you put it in is the thing. The relationships, the rules, the rituals, the boundaries, the taste — that is what makes intelligence usable. Without that, you have a brilliant mind sitting in a featureless white box, useful for parlor tricks, basic searches, and not much else.",
+    "Yet the relationship remains much thinner than their mutual interests should permit.",
 
-    "The future does not belong to people who know how to prompt. It belongs to people who know how to operate intelligence.",
+    "The deeper problem is **CONVERSION**.",
 
-    "A serious AI product is built on the basics — keys, models, messages, token limits. But even the basics are deeper than the syntax. The key is permission; the model is the mind you're calling; The message is intent. The limit is the boundary of response. None of it is magic. All of it is architecture.",
+    "Innovation creates little strategic value when it can't reach the places that need it. A large market creates little advantage when companies cannot enter it with trust, local intelligence, and the ability to execute. Capital remains idle when investors cannot see a credible path from introduction to ownership.",
 
-    "If you want continuity, you build memory. If you want speed, you stream. If you want safety, you keep the keys on the server, never in the hands of a user who didn't ask to carry them. If you want consistent answers, you lower the temperature. If you want clean output, you don't ask politely — you design the room so the model has no choice but to give it to you.",
+    "Israel and Latin America possess many of the ingredients for a consequential partnership. They lack the institutional machinery required to combine them.",
 
-    "This is where most people misread the era. They think quality is a function of the model's intelligence. It isn't. It is a function of the environment the intelligence is placed inside.",
+    "### The Conversion Problem",
 
-    "The prompt matters. BUT, the prompt is not enough. A prompt that worked once has proven almost nothing. Real users are chaos. They misspell, contradict, abandon, return. The only way to know whether a prompt actually works is to evaluate it under fire. Generate test cases. Run them. Grade the output. Ask not just for a score but for the reasoning behind the score. Find where the system breaks. Build it back stronger.",
+    "International cooperation often begins with an introduction.",
 
-    "That is the line between playing with AI and building with it.",
+    "A delegation visits. An embassy hosts a reception. A government signs a memorandum. A chamber assembles a panel. An investor meets a founder. A company presents its technology to a prospective customer.",
 
-    "But the deeper shift happens the moment the model stops being a text generator and becomes an agent. By itself, a language model can only think. It can't read your files, touch your code, query your database, click through an interface, send a message, or do anything in the world. For that, it needs tools. Tools are how intelligence gets hands.",
+    "Then the delegation leaves.",
 
-    "And the second intelligence has hands, the entire design problem changes.",
+    "The conference produces photographs, business cards, and optimistic language. The company returns home and discovers that a foreign market can't be entered through presentation alone. No permanent operating capacity remains, and no institution is accountable for carrying the relationship forward.",
 
-    "Now you are not writing prompts. You are designing permissions. You are designing feedback loops. You are deciding what the model can see, what it can touch, what it can change, and what it must never go near. You are doing the work of a builder, an architect, and a parent all at once.",
+    "This pattern explains why so much bilateral activity produces so little durable integration.",
 
-    "This is why MCP — the Model Context Protocol — is not just another acronym in the alphabet soup. It is a standard. A clean way to plug intelligence into the world without rebuilding the wiring every single time. Tools do things. Resources reveal information. Prompts carry reusable instructions. A document is a resource. A 'summarize this' button is a tool. A pre-tested formatting instruction is a prompt. Three categories. The beginning of an architecture.",
+    "Technologies are presented but they never become localized. Pilots are announced but never expanded and propagated. Investors express interest without acquiring the relationships or intelligence required to deploy capital. Companies enter foreign markets while remaining foreign to the people and institutions around them. Political goodwill exists at the top, but rarely becomes dense enough to survive a change in government or leadership.",
 
-    "And once you go deeper — into Claude Code, into project-level memory, and into hooks that intercept what the model is allowed to read before it reads it — you stop being someone who uses AI and start being someone who governs it. Plan mode for breadth. Thinking mode for depth. Memory files at different scopes. Custom commands that turn repeated work into ritual. Hooks that protect the things that should never be touched.",
+    "The conversion problem is the distance between recognizing that two parties should work together and building the structure through which they actually can.",
 
-    "Now it becomes governance. The more powerful intelligence becomes, the more important boundaries become. Not because we distrust it. Because serious builders respect power.",
+    "Closing that distance requires an institution capable of staying with the relationship from discovery through execution.",
 
-    "This is the real story right now. It’s not chatbots or prompt hacks. And it’s not 'ten ways to get better answers from your AI.' The real story is the shift from prompting models to operating intelligent systems.",
+    "### Reciprocity Changes the Model",
 
-    "The winners of this era will understand that every AI product is a living stack of decisions: context, memory, streaming, security, temperature, files, caching, tools, evals, resources, prompts, permissions, hooks, feedback loops. The model is the mind. The architecture is the body. And without a body, the mind cannot move through the world.",
+    "The corridor cannot operate as a more efficient route for selling Israeli technology into Latin America. And vice versa.",
 
-    "The next great companies will not be built by people who simply ask AI to do things. They will be built by people who give AI a world to operate inside. A world with rules. A world with memory. A world with tools. A world with standards. A world with taste. A world with boundaries. A world where intelligence is not a party trick but infrastructure.",
+    "A serious corridor begins with reciprocity.",
 
-    "That is the new builder literacy. Not 'can you use Claude?' Everyone can use Claude. Anyone can build anything now. The real question is whether you can design the environment in which Claude becomes useful, reliable, fast, safe, measurable, and excellent.",
+    "Consider an Argentine agricultural group adopting an Israeli irrigation or water-monitoring system. The conventional story is that Israel supplies the innovation and Argentina receives it.",
 
-    "That is the line. Between consumer and creator. Between prompt user and system architect. Between playing with intelligence and building with it.",
+    "But the Argentine partner may provide something equally valuable: vast deployment environments, operational data, agricultural knowledge, regional distribution, investment capital, food-security partnerships, and access to additional markets.",
 
-    "The revolution is not that AI can answer us. The revolution is that we can finally build operating systems around intelligence itself. And the people who understand that early are not chasing the future. They're already living in it.",
-  ],
+    "A Colombian city may acquire Israeli cybersecurity, mobility, or emergency-response systems. But the city can also become a testing environment, a source of institutional learning, a regional demonstration market, and a partner in developing technologies that neither party could have produced as effectively alone.",
+
+    "A Brazilian founder may seek access to Israeli research, capital, or technical expertise. That founder may bring industrial capacity, Portuguese-speaking distribution, local talent, regional credibility, and commercial scale that an Israeli company could not reproduce from Tel Aviv.",
+
+    "In each case, the relationship becomes more valuable when both sides are understood as providers.",
+
+    "This changes who participates in the upside. Local partners become builders and owners. Latin American founders and investors gain a place inside Israel’s innovation economy. Israeli companies develop the local intelligence, leadership, and relationships required to become embedded in the markets they enter.",
+
+    "Reciprocity also creates **DURABILITY**. Relationships survive when both sides have something meaningful to lose if the relationship disappears.",
+
+    "### Building an Institutional Corridor",
+
+    "A corridor is usually imagined as a route through which trade, capital, or people move between two places. The ambition here is larger.",
+
+    "The Israel–Latin America Corridor should become an economic and relational territory of its own: a circulating web of companies, institutions, investors, operators, communities, and forms of ownership that exist across both regions at once.",
+
+    "That territory has to be built **DELIBERATELY**.",
+
+    "First, the opportunity has to be discovered. This means finding trapped value: the technology without a market, the market without an operator, the investor without trusted access, the city with a solvable problem, or the founder whose company belongs in a larger ecosystem.",
+
+    "Then the people and institutions around that opportunity have to be mapped. Who has authority? Who controls capital? Who understands the local reality? Who can execute? Which incentives are visible, and which remain unspoken?",
+
+    "Only **THEN** does convening become useful. The purpose of the room is now to place the right people in context and establish what they may be capable of building together.",
+
+    "Translation follows. Language matters, but so do business culture, political realities, risk, status, trust, and time horizon. Many sound transactions fail because the participants inhabit different institutional worlds.",
+
+    "The relationship then needs to become concrete: a pilot, an investment, a market entry mandate, a joint venture, a research partnership, or a new company. Execution brings in local operators, legal structures, technical specialists, public institutions, and capital partners.",
+
+    "Finally, the people who create the value should participate in the value created. Revenue, equity, investment rights, intellectual property, and operating roles transform temporary cooperation into shared ownership.",
+
+    ":::large",
+
+    "That is how an introduction becomes infrastructure.",
+
+    ":::",
+
+    "### Local Depth, Then Scale",
+
+    "Latin America can't be approached as a single market.",
+
+    "Argentina, Colombia, Uruguay, Paraguay, El Salvador, Mexico, and the Caribbean each possess distinct political systems, business cultures, institutional histories, and forms of opportunity. A credible corridor needs local leadership with lived legitimacy, cultural fluency, trusted relationships, and the ability to operate.",
+
+    "Logistically, Argentina should serve as the headquarters for the LATAM corridor. Tel Aviv should function as the principal enterprise and innovation node in Israel, while Jerusalem remains essential to diplomacy and national institutions.",
+
+    "Expansion should follow proof. This discipline also changes how success is measured.",
+
+    "Events held, introductions made, and agreements announced are activity metrics. The harder questions concern permanence.",
+
+    "Was the technology deployed? Did the pilot become a contract? Did capital cross the corridor? Did a company establish lasting operations? Did a local partner gain ownership? Did a new bilateral company emerge? Did the relationship survive political or commercial difficulty?",
+
+    "Those outcomes reveal whether a corridor exists beyond the language used to describe it.",
+
+    "### The Role of HOME Foreign Affairs",
+
+    "HOME Foreign Affairs exists to build this missing institutional layer.",
+
+    "Its role is to identify relationships that should exist, provide the context in which trust can form, translate between institutional worlds, convert shared interest into defined opportunities, and help build the structures through which those opportunities can endure.",
+
+    "Over time, that work may include strategic working rooms, founder and executive communities, market-entry infrastructure, corporate and municipal pilot networks, research partnerships, bilateral residencies, diaspora investment networks, dedicated capital vehicles, and physical HOME Embassies.",
+
+    "The institution should be judged by the gravity the corridor begins to produce.",
+
+    "Do Israeli founders begin to see Latin America as a place to build with? Do Latin American investors and founders begin to see Israel as an ecosystem in which they can participate and create? Do capital, talent, knowledge, and people begin to move naturally in both directions? Do new companies emerge from capabilities that neither region could have assembled alone?",
+
+    "The Israel–Latin America Corridor is an effort to make distance less consequential.",
+
+    "Israel has innovation. Latin America has scale. Both possess capabilities the other cannot easily reproduce.",
+
+    "The opportunity is to build the institutional territory in which those capabilities can finally compound together."
+  ]
 },
+
 
   {
     slug: "placeholder-story-essay-one",
