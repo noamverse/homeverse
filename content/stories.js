@@ -97,8 +97,103 @@ export const stories = [
 
 
   // ── CURATED COLLECTION ───────────────────────────────────────────────────────
+ 
+{
+  slug: "ive-been-building-the-place-i-spent-my-entire-life-looking-for",
+  kind: "essay",
+  title: "I've Been Building The Place I Spent My Entire Life Looking For",
+  publishedDate: "2026-12-01",
+  readTime: "6 min read",
+  category: "ESSAY",
+  byline: "By Noam Rahmian",
+  excerpt:
+    "A lifelong search across cities, cultures, restaurants, and relationships leads to one realization: the place I've been looking for is the place I've been building all along.",
+  heroImage: "/images/stories/the-place-i-spent-my-life-looking-for.jpg",
+  body: [
+    "The past few weeks I've been marinating deeply on the fundamental question: “why HOME?” I've obviously been able to explain it over and over as we've been building the past 2+ years. But I felt the desire to go even deeper and explore even more.",
 
-  
+    "What I came up with was this:",
+
+    "> **I created HOME because I've been trying to build the place I spent my entire life looking for.**",
+
+    "---",
+
+    "What I'm searching for is something much deeper than just “I want to develop real estate.” Because for me, what I've been searching for is more of a CONDITION, a knowing, a feeling of “I am somewhere where I belong.” It's always been a struggle for me to truly feel like I “belong.” As a child, I didn't feel like I belonged at home, so I searched elsewhere. And I was ALWAYS able to find fragments of belonging throughout my journey:",
+
+    "## The fragments of belonging",
+
+    "**Oldsmar, Florida.** At 18 years old when I lived in my first apartment, making substantial money in sales, with my dream car, good friends, and more freedom than I'd ever experienced in my lifetime.",
+
+    "**New Haven, Connecticut.** Where I lived on Wooster Street and could simply walk downstairs and grab a fresh pie from Sally's Apizza.",
+
+    "**New York City.** Where I was originally born and then moved back to as an adult, where I fell in LOVE with the busyness, the noise, the architecture, the diversity, the “city that never sleeps.” Where I felt the most belonging here was, interestingly, nearly three times a week, when I'd visit a small establishment in the Bronx called Step Ins and ordered the same chicken stuffed with broccoli, mashed potatoes, and a coke each time. The server knew my name and order from memory, and even had the same table ready for me every time I came.",
+
+    "**Boston, Massachusetts.** Where I fell in love with the history, the culture, the familial PASSION that all Bostonians share. I used to go to Celtics games, then make my way to Bell in Hand, and finish the night off at Encore. Every person I experienced in Boston felt ALIVE.",
+
+    "**Johns Creek, Georgia.** Where I lived just as businesses were on the upswing again, bouncing back from Covid, and I fell IN LOVE with the entire Atlanta area. I loved the weather and how crisp the cold wind would be in the winter as it hit your face. I loved the fall colors. I used to grab lunch at Marlow's every Sunday, ordering a chicken sandwich with extra pickle spears and champagne, and stay the entire day watching football. I loved going to NARA and Rumi's for dinner and feeling a DEEP sense of belonging knowing that there were establishments that catered to my culture and my home food.",
+
+    "I loved going to Ponce City Market and taking in the always VIBRANT environment. I loved going to Marietta Square Market for lunch and ordering food from four or five vendors at a time, knowing damn well there was no way I was going to finish it all. I loved driving through the winding backroads of Sandy Springs to get to Buckhead and seeing all the beautiful homes and scenery. I loved going to Tongue and Groove every weekend and listening to Bad Bunny in a room FULL of people.",
+
+    "I LOVED Mercedes-Benz Stadium, home of the Falcons, where I discovered that you can provide a PHENOMENAL experience to your guests without ripping them off. I LOVED Avalon and experiencing LIFE there all day, getting a haircut, getting my nails done with a glass of champagne, eating lunch, shopping around, watching a movie, grabbing dinner, and then hanging around to hear the music and see an event.",
+
+    "**San Juan, Puerto Rico.** Where I lived for over a year, and found the exact familial culture I'd been searching for; an entire island of people who are bonded together by their shared identity and pride. It blew my mind how you could walk into La Factoria a total stranger, and leave a few hours later in another stranger's car, letting them show you their home, taking you to El Platanal at 4am, and creating new friendships that have lasted for years. A culture built on relationships and connectedness unlike anything I've witnessed before.",
+
+    "**Medellin, Colombia.** Where I experienced some of the most intricately designed malls and community infrastructures you'll ever see, designed SPECIFICALLY for human collisions and interactions. A culture predicated on family first, not transactions. People who you meet at a restaurant one day, and the next day they're introducing you to their family and inviting you horseback riding through the mountains.",
+
+    "---",
+
+    "Throughout my life, I've found many fragments of what I'm looking for. And much of the struggle I've faced has been piecing them together and INTEGRATING them. Even beyond just the cities and countries I've lived in, it's been nearly impossible to put together all of the experiences I've had, almost like the world's most complex jigsaw puzzle.",
+
+    "## The question that connected it all",
+
+    "As a child, my dream was to open a restaurant, more specifically, I wanted to be like Gordon Ramsay. When I was five, I wrote the menu and the concept for “Noam's International Cuisine,” a revolutionary concept where a person could go to the same restaurant and choose from a menu selection consisting of dishes from EVERY nation. Feasible? Probably not. But when you're five, everything is feasible.",
+
+    "And then I dropped out of high school and found my first job at a restaurant, then bounced to another restaurant, then went to sales, then went to management, then founded a multi-million dollar energy solutions company, then founded a multi-million dollar insurance company, then built my own firm and invested in 20+ MORE companies across multiple sectors.",
+
+    "It's only natural that the core question becomes: “How the hell do I piece all of these together? How do they all connect?”",
+
+    "And the simplest form of an answer that I came up with is rather simple, but still complex enough that it lights up the soul...",
+
+    ":::large",
+
+    "I want to design environments where life feels **FULL**.",
+
+    ":::",
+
+    "And I've been doing it all my life! It's shown up everywhere! But it goes one layer even deeper than that.",
+
+    ":::large",
+
+    "I've been trying to build the place I spent my entire life looking for.",
+
+    ":::",
+
+    "And I've spent a long time finding and executing individual fragments. Asking “which of the many hats I wear is the real me?” Only to find out that the hats I was wearing were never actually me, but rather capabilities and functions.",
+
+    "## A lifelong apprenticeship in world building",
+
+    "So when I zoomed out and looked at the bigger picture, rather than looking at my life in fragments through tiny key holes, the whole thing became much clearer, because my life isn't an assembly of unrelated chapters, it's actually been one lifelong apprenticeship in **world building.**",
+
+    "Many of us in our lifetimes look at the spectrum of who we've been, are, and may become, and ask “what was all of that for?” But I truly believe the experiences I've had have been for a reason, and when we expand our perspective to the bird's eye view, the reasoning becomes much clearer as you begin to piece together the lessons, the experiences, the things you loved, and the things you didn't love.",
+
+    "---",
+
+    "My search for home included years of looking externally to new cities, new countries, new places, and new people. And while we can find pieces of home in these things, fundamentally, home is not an external object, but rather an internal truth.",
+
+    "So what we create at **HOME** is never simply “real estate development,” nor will it ever be, because such an oversimplification misses the entire point of why we do what we do.",
+
+    "> **We are building environments that help people experience the condition the word HOME has always pointed toward.**",
+
+    "And what HOME points towards is...",
+
+    ":::large",
+
+    "**BELONGING.**",
+
+    ":::"
+  ]
+},
+
   {
     slug: "i-lived-next-to-the-future",
     kind: "essay",
