@@ -112,10 +112,23 @@ import { useEffect } from "react";
            return (
              <blockquote
                key={key}
-                      {/* Body — supports plain paragraphs and optional editorial formatting markers */}
-        <StoryBody body={story.body} />
+               className="story-body-quote home-reveal"
+               style={revealStyle}
+             >
+               <p>{renderInlineFormatting(block.content, key)}</p>
+             </blockquote>
+           );
+         }
 
-"-line-" + lineIndex}>
+         if (block.type === "large") {
+           return (
+             <div
+               key={key}
+               className="story-body-large home-reveal"
+               style={revealStyle}
+             >
+               {block.content.map((line, lineIndex) => (
+                 <p key={key + "-line-" + lineIndex}>
                    {renderInlineFormatting(line, key + "-line-" + lineIndex)}
                  </p>
                ))}
@@ -242,21 +255,8 @@ export default function StoryArticleClient({ story, related }) {
           </div>
         )}
 
-        {/* Body */}
-        <div style={{ maxWidth: "65ch", margin: "0 auto" }}>
-          {story.body.map((paragraph, i) => (
-            <p key={i} className="home-reveal" style={{
-              fontFamily: "Inter, sans-serif",
-              fontSize: "1.05rem",
-              lineHeight: 1.75,
-              color: "var(--text)",
-              marginBottom: "1.75rem",
-              transitionDelay: `${i * 60}ms`,
-            }}>
-              {paragraph}
-            </p>
-          ))}
-        </div>
+        {/* Body — supports plain paragraphs and optional editorial formatting markers */}
+        <StoryBody body={story.body} />
 
         {/* Hairline divider */}
         <div className="home-reveal" style={{
