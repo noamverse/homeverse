@@ -185,7 +185,7 @@ export const stories = [
     "Tracing a family history of migration, construction, and enterprise into a personal calling to develop and bring extraordinary places to life.",
   pullQuote:
     "We need to stop thinking exclusively about how to get people into buildings, and start thinking about what becomes possible when we give people somewhere they actually want to belong.",
-  heroImage: "/images/stories/the-art-of-bringing-places-to-life.jpg",
+  heroImage: "/images/stories/the-art-of-bringing-places-to-life-jpg",
   body: [
     "I've found myself evolving into a new chapter over the last couple of years. A chapter that in many ways starting long before I was even born...",
 
