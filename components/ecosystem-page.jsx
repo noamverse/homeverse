@@ -412,7 +412,7 @@ export default function EcosystemPage() {
         <section className="eco-closing home-reveal">
           <div className="eco-closing__glow" aria-hidden="true" />
           <p className="eco-closing__title">
-            HOME is an institution built through people, enterprises, capital, places, and relationships, each contributing to a world in which human life can become more interconnected, more prosperous, and more full.
+            HOME is an institution built through people and relationships, each contributing to a world in which human life can become more interconnected, more prosperous, and more full.
           </p>
           <p className="eco-closing__coda">
             Life is a family, not a marketplace.
