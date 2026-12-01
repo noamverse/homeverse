@@ -40,18 +40,23 @@ export default function PhilosophyPage() {
           </blockquote>
           <p className="phil-core__body">
   Modern life has been systematically fragmented. Where we live, work, eat, build, invest, gather, and belong
-  have been separated into disconnected, transactional boxes. Cities and enterprises have been engineered around isolated extraction
-  —treating people as passing consumers rather than interconnected human life. HOME exists to bring the world back together.
+  have been separated into disconnected silos, each organized around its own function and commercial logic. People become consumers, businesses become revenue streams, places become assets, and relationships become instruments of opportunity. The human being is reduced to a role within a system that rarely accounts for the fullness of their life. HOME exists to bring the world back together.
 </p>
 
 <p
   className="phil-core__body"
   style={{ marginTop: "1.5rem" }}
 >
-  We take places and enterprises organized around isolated transactions and reorganize them around interconnected, interoperating human life.
-  Whether we are turning around a stagnant business, activating an underutilized retail property, or developing a mixed-use Urbanburb from the ground up,
-  we ask one governing question: What is the highest and best life this ecosystem can support?
+  We take people, enterprises, places, and institutions organized around isolated transactions and bring them into interconnected, interoperating systems of human life. 
+  We originate opportunities, develop enterprises, raise capital, transform places, cultivate relationships, and build the infrastructure through which entire cities and ecosystems can flourish.
+</p>
 
+<p
+  className="phil-core__body"
+  style={{ marginTop: "1.5rem" }}
+>
+  Whether we are turning around an underperforming enterprise, developing an entrepreneurial venture, transforming an overlooked property, or connecting institutions across borders, we consistently ask ourselves what becomes possible when we build around the full experience of being human.
+    
           </p>
         </div>
       </section>
