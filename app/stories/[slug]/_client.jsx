@@ -3,6 +3,148 @@
 import Link from "next/link";
 import { useEffect } from "react";
 
+ // ── Story-body formatting ───────────────────────────────────────────────────
+ // Formatting is deliberately opt-in so existing plain-text stories keep the
+ // exact paragraph treatment they already have.
+
+ function renderInlineFormatting(value, keyPrefix) {
+   const parts = value.split(/(\*\*.+?\*\*|\*[^*]+?\*)/g);
+
+   return parts.map((part, index) => {
+     if (part.startsWith("**") && part.endsWith("**") && part.length > 4) {
+       return <strong key={keyPrefix + "-bold-" + index}>{part.slice(2, -2)}</strong>;
+     }
+
+     if (part.startsWith("*") && part.endsWith("*") && part.length > 2) {
+       return <em key={keyPrefix + "-italic-" + index}>{part.slice(1, -1)}</em>;
+     }
+
+     return part;
+   });
+ }
+
+ function parseStoryBlocks(body) {
+   const entries = Array.isArray(body) ? body : [];
+   const blocks = [];
+
+   for (let i = 0; i < entries.length; i += 1) {
+     const entry = typeof entries[i] === "string" ? entries[i] : String(entries[i] ?? "");
+
+     // A large statement is enclosed by two explicit ::: markers. If the
+     // closing marker is missing, the opening marker remains ordinary text.
+     if (entry === ":::large") {
+       const closingIndex = entries.indexOf(":::", i + 1);
+
+       if (closingIndex > i + 1) {
+         blocks.push({
+           type: "large",
+           content: entries.slice(i + 1, closingIndex).map((item) =>
+             typeof item === "string" ? item : String(item ?? "")
+           ),
+         });
+         i = closingIndex;
+         continue;
+       }
+     }
+
+     if (entry === "---") {
+       blocks.push({ type: "divider" });
+       continue;
+     }
+
+     if (entry.startsWith("### ")) {
+       blocks.push({ type: "heading3", content: entry.slice(4) });
+       continue;
+     }
+
+     if (entry.startsWith("## ")) {
+       blocks.push({ type: "heading2", content: entry.slice(3) });
+       continue;
+     }
+
+     if (entry.startsWith("> ")) {
+       blocks.push({ type: "quote", content: entry.slice(2) });
+       continue;
+     }
+
+     blocks.push({ type: "paragraph", content: entry });
+   }
+
+   return blocks;
+ }
+
+ function StoryBody({ body }) {
+   const blocks = parseStoryBlocks(body);
+
+   return (
+     <div style={{ maxWidth: "65ch", margin: "0 auto" }}>
+       {blocks.map((block, i) => {
+         const revealStyle = { transitionDelay: (i * 60) + "ms" };
+         const key = "story-block-" + i;
+
+         if (block.type === "divider") {
+           return (
+             <hr
+               key={key}
+               className="story-body-divider home-reveal"
+               aria-hidden="true"
+               style={revealStyle}
+             />
+           );
+         }
+
+         if (block.type === "heading2" || block.type === "heading3") {
+           const Heading = block.type === "heading2" ? "h2" : "h3";
+           const levelClass = block.type === "heading2" ? "story-body-heading--h2" : "story-body-heading--h3";
+
+           return (
+             <Heading
+               key={key}
+               className={"story-body-heading " + levelClass + " home-reveal"}
+               style={revealStyle}
+             >
+               {renderInlineFormatting(block.content, key)}
+             </Heading>
+           );
+         }
+
+         if (block.type === "quote") {
+           return (
+             <blockquote
+               key={key}
+                      {/* Body — supports plain paragraphs and optional editorial formatting markers */}
+        <StoryBody body={story.body} />
+
+"-line-" + lineIndex}>
+                   {renderInlineFormatting(line, key + "-line-" + lineIndex)}
+                 </p>
+               ))}
+             </div>
+           );
+         }
+
+         return (
+           <p
+             key={key}
+             className="home-reveal story-body-paragraph"
+             style={{
+               fontFamily: "Inter, sans-serif",
+               fontSize: "1.05rem",
+               lineHeight: 1.75,
+               color: "var(--text)",
+               marginBottom: "1.75rem",
+               transitionDelay: (i * 60) + "ms",
+             }}
+           >
+             {renderInlineFormatting(block.content, key)}
+           </p>
+         );
+       })}
+     </div>
+   );
+ }
+
+
 export default function StoryArticleClient({ story, related }) {
   useEffect(() => {
     const prefersReduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
