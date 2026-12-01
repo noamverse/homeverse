@@ -98,6 +98,149 @@ export const stories = [
 
   // ── CURATED COLLECTION ───────────────────────────────────────────────────────
 
+  
+  {
+    slug: "i-lived-next-to-the-future",
+    kind: "essay",
+    title: "I Lived Next to the Future Before I Knew What to Call It.",
+    publishedDate: "2026-12-01",
+    readTime: "6 min read",
+    category: "ESSAY",
+    byline: "By Noam Rahmian",
+    excerpt:
+      "A childhood obsession with cities, an unexpected discovery at Avalon, and the idea that would eventually become HOME.",
+    heroImage: "/images/stories/i-lived-next-to-the-future.jpg",
+    body: [
+      "I think I've been trying to build the same thing my entire life without knowing what to call it.",
+
+      "When I was a little kid, I LOVED cities. I used to memorize every building, I used to read about every new development. I was always fascinated by how cities are built and what goes into shaping peoples' entire lives through building.",
+
+      "In kindergarten and early elementary school, I used to take sheets of copy paper, fold them into buildings, draw storefronts onto them, color them, and connect them together with a stapler to create these large paper cities. I'd make movie theaters and grocery stores and restaurants. And then I'd add more paper to create the streets in between.",
+
+      "Eventually, my second grade teacher gave me an entire classroom wall and let me turn it into a giant three dimensional paper city. I honestly had no clue what I was doing. I just knew that I loved making places where things happened.",
+
+      "Around the same age, I was already inventing restaurants. When I was five, I created a concept I called Noam's International Cuisine, a restaurant organized around food from different countries, all brought together under one roof. I imagined a restaurant where people could come in and order from any country they want, and then mix and match depending on what they were in the mood for. Feasible? Probably not. But for a five year old, it was SO exciting.",
+
+      "Since then, I've spent years imagining restaurants, menus, brands, businesses, institutions, and places. I've created so many brands, some of which I've even had the joy of bringing to life and growing. What I didn't realize was that they were all pieces of the same idea.",
+
+      "Then I lived in Atlanta. Specifically in Johns Creek. And for a period of my life that was complicated in many ways, there was one thing I genuinely loved:",
+
+      "Avalon.",
+
+      "My first experience at Avalon was my first night after moving, I went to dinner with my business partners at a place called Rumi's. I remember how wide my eyes got when I pulled into Avalon Boulevard, I'd never seen ANYTHING like this place in my entire life. As a Persian-Israeli, it's rare enough to find Persian restaurants (little did I know Atlanta is full of them), but what was even rarer was the ecosystem in which the Persian restaurant was nestled into.",
+
+      "After that first experience, I went there constantly. Nearly daily.",
+
+      "Haircut in the morning.",
+
+      "Mani-pedi right afterwards.",
+
+      "Lunch at Marlow's.",
+
+      "Pick up a few groceries at Whole Foods.",
+
+      "Dinner.",
+
+      "Ice cream.",
+
+      "Movies.",
+
+      "Events.",
+
+      "Walking around.",
+
+      "Exploring.",
+
+      "Sometimes I was there just because I wanted to be there. I'd just sit outside in the crisp Alpharetta air and take in the atmosphere.",
+
+      "I didn't have a word for why I loved it so much. It simply felt different. It felt ALIVE. It felt like somewhere you could live a life, not just run an errand and leave. I was completely captivated.",
+
+      "Years later, while trying to understand what I actually wanted to build with my life, I encountered a word I had barely ever heard before:",
+
+      "URBANBURB.",
+
+      "So I started researching. And researching. And researching. I jumped head first into the \"urbanburb rabbit hole.\" And then something almost surreal happened.",
+
+      "I realized that one of the earliest and most prominent examples of the urbanburb concept was the place I had already spent so much of my life experiencing. Avalon.",
+
+      "I had been living next to the prototype without knowing I was looking at a prototype. I didn't invent the urbanburb, but Mark Toro and the people who built Avalon proved something important.",
+
+      "They successfully demonstrated that people wanted the vibrancy, walkability, hospitality, dining, culture, entertainment and social energy of a city without giving up the livability and permanence of home. They proved the urbanburb could work.",
+
+      "And suddenly I could see something else. Because I immediately started asking:",
+
+      "What if we didn't stop at urban life in a suburban setting?",
+
+      "What if we designed the place around the whole human life?",
+
+      "What if you could live there; work there; create there; eat there; exercise there; learn there; raise a family there; start a company there; meet friends there; celebrate there; rest there; worship there; discover something there; build something there; and then go home...",
+
+      "Because you already are.",
+
+      "That's when the idea of the First Place emerged. The world gave us the concept of the first place, the second place, and the third place. Home + work + somewhere else.",
+
+      "But perhaps the next generation of development shouldn't just be about adding more destinations, what if it could reunite the fragments?",
+
+      "Because the human being is whole. But our cities currently aren't. We built extraordinary systems for individual functions while separating them from one another. Then we built roads to move lonely human beings between the pieces. In other words, we optimized the parts...",
+
+      "And forgot the whole.",
+
+      "HOME exists to reverse that. We believe the fundamental unit of development is not the parcel, building, or even the neighborhood, but actually the human life that circulates within.",
+
+      "We believe real estate IS social infrastructure.",
+
+      "We believe urban design IS relationship design.",
+
+      "We believe hospitality IS belonging infrastructure.",
+
+      "We believe commerce CAN strengthen community.",
+
+      "We believe capital CAN compound life.",
+
+      "We believe every place SHOULD have a unique soul.",
+
+      "And we believe that fullness isn't just something a person feels, it's something a society can physically build.",
+
+      "And so... We design, build, and operate First Places of Fullness: integrated human environments where living, working, creating, eating, gathering, playing, learning, resting, celebrating, serving, and belonging can exist as parts of one continuous life.",
+
+      "We call the physical expression of this idea an Urbanburb.",
+
+      "Not because we invented the word, we didn't. But because someone else was wise enough to name the beginning of a revolutionary idea.",
+
+      "We want to build what comes next. Our model is foundationalized on one, consistent global philosophy with infinite hyper-local souls. A place shaped by its people.",
+
+      "A place that changes with the seasons.",
+
+      "A place that smells like dinner at 7 PM.",
+
+      "Sounds like children laughing at 5 PM.",
+
+      "Glows with lights during the holidays.",
+
+      "Creates businesses, friendships, memories, opportunities, REAL belonging.",
+
+      "A place you don't simply visit but are actually a part of, where strangers become neighbors, neighbors become friends, and friends become family.",
+
+      "A place that gives more life than it consumes.",
+
+      "A place that doesn't ask: “What can we extract from this land?”",
+
+      "but instead builds on the premise of:",
+
+      "“What kind of LIFE can this land make possible?”",
+
+      "That question is why HOME exists. And perhaps that's why the word home itself feels so inevitable, because the destination was never really the mall, nor was it ever the development or the city. It was always the FEELING. The feeling that there is somewhere that you belong. That a place in this world exists to receive you, nourish you, and surprise you.",
+
+      "I spent years trying to figure out what I truly wanted to build, and in the process I ended up building some REALLY cool things. But then I realized something strange, the thing I truly wanted to build was something I had been building in my imagination since I was five.",
+
+      "I just didn't have the word.",
+
+      "Now I do.",
+
+      "HOME."
+    ]
+  },
+
   {
   slug: "the-black-curtain",
   kind: "poem",
