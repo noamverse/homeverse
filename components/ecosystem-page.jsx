@@ -138,10 +138,7 @@ const EMERGING_NEXT = [
     name: "HOME Ventures",
     desc: "Establishing the investment architecture and ownership structures through which the ecosystem can finance and participate in the long-term value it creates.",
   },
-  {
-    name: "HOME Hospitality (first concept)",
-    desc: "Bringing our first restaurant concept to reality.",
-  },
+  
 ];
 
 const PATHWAYS = [
