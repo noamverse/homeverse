@@ -71,37 +71,37 @@ const BRANCHES = [
 const COMPOUND_NODES = [
   {
     label: "RELATIONSHIP",
-    desc: "Someone enters the ecosystem through a real relationship.",
+    desc: "Everything begins with people. Relationships allow us to recognize potential that isolated transactions would overlook.",
     color: "#4a7fcf",
   },
   {
     label: "STORY",
-    desc: "We see them, listen to them, and relate to them.",
+    desc: "People and possibilities must be received. Stories give meaning to what is being built and make it possible for others to recognize themselves in it.",
     color: "#7c5cbf",
   },
   {
     label: "DISTRIBUTION",
-    desc: "Their story travels through our platform and ecosystem.",
+    desc: "The vision needs to reach the world.",
     color: "#d4763b",
   },
   {
     label: "AMPLIFICATION",
-    desc: "New people find them through us.",
+    desc: "The right relationships create new reach and circulation.",
     color: "#b43723",
   },
   {
-    label: "CAPITAL",
-    desc: "Belief-driven investment flows toward the aligned.",
+    label: "CAPITALIZATION",
+    desc: "Belief now becomes participation.",
     color: "#c9a84c",
   },
   {
     label: "INFRASTRUCTURE",
-    desc: "We give them the tools, spaces, and network to scale.",
+    desc: "Possibility becomes reality. We build the systems and environments required to make the vision operational.",
     color: "#e8e4dd",
   },
   {
     label: "BELONGING",
-    desc: "They stay. They compound. They bring others home.",
+    desc: "The ecosystem becomes a place to participate. People build within it, reciprocate, circulate, and benefit.",
     color: "#c9a84c",
   },
 ];
