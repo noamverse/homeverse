@@ -1,9 +1,9 @@
 const expressions = [
-  { label: "Business", tagline: "Relational over transactional." },
-  { label: "Hospitality", tagline: "Belonging over service." },
-  { label: "Investing", tagline: "Belief over extraction." },
-  { label: "Media", tagline: "Truth over performance." },
-  { label: "Community", tagline: "Connection over networking." },
+  { label: "Business", tagline: "Enterprise as relationship rather than extraction." },
+  { label: "Hospitality", tagline: "Orchestrating belonging." },
+  { label: "Investing", tagline: "Stewardship and shared value." },
+  { label: "Storytelling", tagline: "Soul piercing expression and resonation." },
+  { label: "Community", tagline: "Creating kinship and shared identity." },
 ];
 
 export const metadata = {
