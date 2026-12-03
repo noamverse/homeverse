@@ -138,7 +138,7 @@ socials: {
   category: "STEWARD",
   excerpt: "Mark’s Superpower: Unburying brilliance. The ability to see potential in people, brands, and organizations that they themselves haven't recognized yet.",
   pullQuote: "'Trust in the Lord with all your heart, and lean not on your own understanding. In all your ways acknowledge Him and He shall direct your path. Proverbs 3:5-6'",
-  heroImage: "/images/features/mark-lebrun.png.jpg",
+  heroImage: "/images/features/mark-lebrun.png",
   heroImageWide: "/images/features/mark-lebrun-feature.png.jpg",
   company: "Rally Initiative",
   companyUrl: "https://marklebrun.com/",
