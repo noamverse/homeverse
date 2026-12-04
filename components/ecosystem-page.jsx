@@ -382,7 +382,7 @@ export default function EcosystemPage() {
               <h2 className="eco-section-title eco-section-title--narrow">Ways To Relate</h2>
               <p className="eco-relate-intro">
                 HOME is built through relationships. The ecosystem brings together people with different capabilities, ambitions, resources, and perspectives.
-                There is no single way to participate in the world we are building. What matters is the relationship, the shared purpose, and what becomes possible when we build together.
+                There is no right or wrong way to participate in the world we are building. What matters is the relationship, the shared purpose, and what becomes possible when we build together.
               </p>
               <div className="eco-section-rule" aria-hidden="true" />
             </div>
