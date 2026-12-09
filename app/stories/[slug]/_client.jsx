@@ -177,11 +177,13 @@ export default function StoryArticleClient({ story, related }) {
     return () => observer.disconnect();
   }, []);
 
-  const formattedDate = new Date(story.publishedDate).toLocaleDateString("en-US", {
-    month: "long",
-    day: "numeric",
-    year: "numeric",
-  });
+  const [year, month, day] = story.publishedDate.split("-").map(Number);
+
+const formattedDate = new Date(year, month - 1, day).toLocaleDateString("en-US", {
+  month: "long",
+  day: "numeric",
+  year: "numeric",
+});
 
   return (
     <main style={{ position: "relative", minHeight: "100vh" }}>
