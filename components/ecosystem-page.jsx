@@ -11,7 +11,7 @@ const BRANCHES = [
     name: "OSHER",
     status: "ACTIVE",
     tone: "active",
-    thesis: "Relational Ecosystem Building & Integration.",
+    thesis: "The Soulpreneur Engine.",
     description:
       "OSHER develops, turns around, and integrates relational enterprises and underutilized assets into thriving local ecosystems. We circulate economic value locally so human fullness and maximum profitability reinforce one another.",
     anchor: "#osher",
