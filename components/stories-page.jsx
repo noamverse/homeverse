@@ -6,15 +6,20 @@ import stories from "@/content/stories";
 
 // ── Helpers ───────────────────────────────────────────────────────────────────
 
+function parseDateParts(dateStr) {
+  const [year, month, day] = dateStr.split("-").map(Number);
+  return new Date(year, month - 1, day);
+}
+
 function formatMonthYear(dateStr) {
-  return new Date(dateStr).toLocaleDateString("en-US", {
+  return parseDateParts(dateStr).toLocaleDateString("en-US", {
     month: "long",
     year: "numeric",
   });
 }
 
 function formatMonthDayYear(dateStr) {
-  return new Date(dateStr).toLocaleDateString("en-US", {
+  return parseDateParts(dateStr).toLocaleDateString("en-US", {
     month: "long",
     day: "numeric",
     year: "numeric",
