@@ -21,7 +21,7 @@ const PLANETS = [
   {
     id: "osher",
     label: "OSHER",
-    tooltip: "Relational enterprise and ecosystem development.",
+    tooltip: "The Soulpreneur Engine",
     orbitR: 195,
     size: 46,
     color: "#d4763b",
